@@ -1,0 +1,47 @@
+[
+  {
+    "hostname": "R1",
+    "device_type": "cisco_ios",
+    "host": "192.168.122.201",
+    "username": "admin",
+    "password": "cisco123",
+    "ssh_strict": false,
+    "system_host_keys": false,
+    "config_commands": [
+      "interface Loopback0",
+      "description Router-ID for R1",
+      "ip address 1.1.1.1 255.255.255.255",
+      "no shutdown"
+    ]
+  },
+  {
+    "hostname": "R2",
+    "device_type": "cisco_ios",
+    "host": "192.168.122.202",
+    "username": "admin",
+    "password": "cisco123",
+    "ssh_strict": false,
+    "system_host_keys": false,
+    "config_commands": [
+      "interface Loopback0",
+      "description Router-ID for R2",
+      "ip address 2.2.2.2 255.255.255.255",
+      "no shutdown"
+    ]
+  },
+  {
+    "hostname": "R3",
+    "device_type": "cisco_ios",
+    "host": "192.168.122.203",
+    "username": "admin",
+    "password": "cisco123",
+    "ssh_strict": false,
+    "system_host_keys": false,
+    "config_commands": [
+      "interface Loopback0",
+      "description Router-ID for R3",
+      "ip address 3.3.3.3 255.255.255.255",
+      "no shutdown"
+    ]
+  }
+]

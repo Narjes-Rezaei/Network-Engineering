@@ -1,0 +1,7 @@
+cat << 'EOF' > .gitignore
+project-files/
+
+.vscode/
+__pycache__/
+*.pyc
+EOF

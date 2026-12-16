@@ -1,0 +1,50 @@
+{
+    "R1": {
+        "ip": "192.168.122.201",
+        "status": "ONLINE",
+        "system_metrics": {
+            "cpu_five_min_percent": 5,
+            "memory_used_percent": 7.64
+        },
+        "interfaces": [
+            {
+                "interface": "FastEthernet0/0",
+                "ip_address": "192.168.122.201",
+                "status": "up",
+                "protocol": "up"
+            }
+        ]
+    },
+    "R2": {
+        "ip": "192.168.122.202",
+        "status": "ONLINE",
+        "system_metrics": {
+            "cpu_five_min_percent": 5,
+            "memory_used_percent": 7.64
+        },
+        "interfaces": [
+            {
+                "interface": "FastEthernet0/0",
+                "ip_address": "192.168.122.202",
+                "status": "up",
+                "protocol": "up"
+            }
+        ]
+    },
+    "R3": {
+        "ip": "192.168.122.203",
+        "status": "ONLINE",
+        "system_metrics": {
+            "cpu_five_min_percent": 5,
+            "memory_used_percent": 7.64
+        },
+        "interfaces": [
+            {
+                "interface": "FastEthernet0/0",
+                "ip_address": "192.168.122.203",
+                "status": "up",
+                "protocol": "up"
+            }
+        ]
+    }
+}
